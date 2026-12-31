@@ -8,7 +8,7 @@ import styles from "./site-menu.module.css";
 
 const LINKS = [
   { label: "Home", href: "/" },
-  { label: "Work", href: "#work" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];
@@ -27,7 +27,6 @@ export default function SiteMenu() {
     getServerPortalTarget,
   );
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const closeRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -62,7 +61,7 @@ export default function SiteMenu() {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     document.addEventListener("keydown", onKeyDown);
-    closeRef.current?.focus();
+    panelRef.current?.focus();
 
     return () => {
       document.body.style.overflow = previousOverflow;
@@ -83,13 +82,7 @@ export default function SiteMenu() {
         onClick={() => setOpen(true)}
         className={`${styles.trigger} order-2 ml-auto md:order-none md:ml-0`}
       >
-        <Image
-          src="/menu-button/menu-button.svg"
-          alt=""
-          width={110}
-          height={55}
-          className={styles.triggerImage}
-        />
+        <span className={styles.triggerLabel}>MENU</span>
       </button>
 
       {portalTarget &&
@@ -102,6 +95,7 @@ export default function SiteMenu() {
             aria-label="Site menu"
             aria-hidden={!open}
             inert={!open}
+            tabIndex={-1}
             className={`${styles.panel}${open ? ` ${styles.panelOpen}` : ""}`}
           >
             <div className={styles.grid} aria-hidden="true">
@@ -142,15 +136,6 @@ export default function SiteMenu() {
             </nav>
 
             <button
-              type="button"
-              onClick={() => setOpen(false)}
-              className={styles.panelMenuButton}
-            >
-              MENU
-            </button>
-
-            <button
-              ref={closeRef}
               type="button"
               aria-label="Close menu"
               onClick={() => setOpen(false)}

@@ -16,49 +16,42 @@
   opacity: 0.8;
 }
 
-.trigger:focus-visible,
-.panelMenuButton:focus-visible,
-.closeButton:focus-visible,
+.trigger:focus-visible {
+  outline: none;
+}
+
+.trigger:focus-visible .triggerLabel {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .navigation a:focus-visible,
 .contact a:focus-visible {
   outline: 2px solid #f8cd99;
   outline-offset: 4px;
 }
 
-.triggerImage {
-  display: block;
-  width: auto;
-  height: clamp(2.1rem, 3.6vw, 3.4rem);
+.closeButton:focus-visible {
+  outline: 2px solid #f8cd99;
+  outline-offset: 4px;
 }
 
-.panelMenuButton {
-  position: absolute;
-  top: 14.25%;
-  right: 3.36%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: #fff;
-  font: inherit;
-  font-size: 3.1vw;
-  letter-spacing: 0.035em;
+.triggerLabel {
+  font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+  font-weight: 600;
   line-height: 1;
-  cursor: pointer;
-  transition: opacity 200ms;
-}
-
-.panelMenuButton:hover {
-  opacity: 0.8;
 }
 
 .panel {
   position: fixed;
-  z-index: 50;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 27.3vw;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  height: 25vw;
+  display: grid;
+  grid-template-columns: 15.4% 15.8% 15% 15.3% 15.4% 23.1%;
+  grid-template-rows: 45% 25% 30%;
   overflow: hidden;
+  outline: none;
   background: #000;
   color: #f8cd99;
   transform: translateY(-100%);
@@ -132,61 +125,61 @@
 }
 
 .smiley {
-  position: absolute;
-  top: -2.85%;
-  left: 2.12%;
-  width: 11.8vw;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: center;
+  align-self: center;
+  width: 10vw;
   height: auto;
 }
 
 .wordmark {
-  position: absolute;
-  top: 54.75%;
-  left: 0.83%;
-  width: 14.22vw;
+  grid-column: 1;
+  grid-row: 3;
+  justify-self: center;
+  align-self: center;
+  width: 15vw;
   height: auto;
+  transform: translateY(-2.1vw);
 }
 
 .navigation {
-  position: absolute;
-  top: 43%;
-  left: 15.4%;
-  width: 61.5%;
-  height: 26%;
-  transform: translateY(2.25px);
+  display: contents;
 }
 
 .navigation ul {
-  display: grid;
-  width: 100%;
-  height: 100%;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: center;
-  justify-items: center;
+  display: contents;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.navigation li {
+  display: flex;
+  grid-row: 2;
+  align-items: center;
+  justify-content: center;
+}
+
 .navigation li:nth-child(1) {
-  transform: translateX(-0.42vw);
+  grid-column: 2;
 }
 
 .navigation li:nth-child(2) {
-  transform: translateX(0.69vw);
+  grid-column: 3;
 }
 
 .navigation li:nth-child(3) {
-  transform: translateX(0.35vw);
+  grid-column: 4;
 }
 
 .navigation li:nth-child(4) {
-  transform: translateX(0.07vw);
+  grid-column: 5;
 }
 
 .navigation a {
   color: inherit;
-  font-size: 3.5vw;
+  font-size: 3.1vw;
   font-weight: 600;
   letter-spacing: 0.045em;
   line-height: 1;
@@ -201,19 +194,18 @@
 }
 
 .closeButton {
-  position: absolute;
-  top: 57%;
-  left: 85.9%;
+  grid-column: 6;
+  grid-row: 1;
+  justify-self: center;
+  align-self: center;
   display: flex;
   width: 4.8vw;
-  height: auto;
   align-items: center;
   justify-content: center;
   padding: 0;
   border: 0;
-  background: transparent;
+  background: none;
   cursor: pointer;
-  transform: translate(-50%, -50%);
   transition: opacity 200ms;
 }
 
@@ -228,18 +220,20 @@
 }
 
 .contact {
-  position: absolute;
-  right: 0.2vw;
-  bottom: 4.75%;
+  grid-column: 6;
+  grid-row: 3;
+  justify-self: end;
+  align-self: end;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
+  margin: 0 1vw 1vw 0;
   color: inherit;
   font-family: monospace;
   font-size: 1.15vw;
   font-weight: 700;
   letter-spacing: 0.04em;
-  line-height: 0.9;
+  line-height: 1.1;
 }
 
 .contact a {
@@ -249,14 +243,8 @@
 }
 
 @media (max-width: 767px) {
-  .panelMenuButton {
-    top: 20px;
-    right: 20px;
-    font-size: 1rem;
-  }
-
   .panel {
-    width: 100%;
+    display: block;
     height: 100vh;
     height: 100dvh;
     min-height: 100svh;
@@ -267,19 +255,24 @@
   }
 
   .smiley {
+    position: absolute;
     top: 24px;
     left: 20px;
-    width: 56px;
+    width: clamp(5.5rem, 22vw, 7rem);
   }
 
   .wordmark {
+    position: absolute;
     top: auto;
     bottom: 22%;
     left: 20px;
     width: min(48vw, 180px);
+    transform: none;
   }
 
   .navigation {
+    display: block;
+    position: absolute;
     top: 50%;
     left: 0;
     width: 100%;
@@ -294,7 +287,7 @@
   }
 
   .navigation li {
-    transform: none;
+    display: block;
   }
 
   .navigation a {
@@ -302,14 +295,15 @@
   }
 
   .closeButton {
-    top: 76px;
-    right: 16px;
+    position: absolute;
+    top: 24px;
+    right: 24px;
     left: auto;
     width: max(44px, 12vw);
-    transform: none;
   }
 
   .contact {
+    position: absolute;
     right: 20px;
     bottom: 24px;
     font-size: clamp(0.85rem, 3.6vw, 1rem);

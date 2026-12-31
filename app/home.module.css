@@ -67,7 +67,7 @@
 .bookingButton {
   position: absolute;
   left: 100%;
-  bottom: 1vw;
+  bottom: 0;
   display: inline-block;
   width: 14vw;
   height: 3.5vw;

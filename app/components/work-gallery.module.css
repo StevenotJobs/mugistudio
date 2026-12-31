@@ -1,0 +1,526 @@
+.workPage {
+  min-height: 100vh;
+  min-height: 100svh;
+  background: #000;
+  color: #f8cd99;
+}
+
+.header {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  right: clamp(1.25rem, 2.2vw, 3rem);
+  left: clamp(1.25rem, 2.2vw, 3rem);
+  display: flex;
+  height: clamp(4.75rem, 9vh, 6.5rem);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.homeLink {
+  display: block;
+  width: clamp(2.75rem, 5vw, 5rem);
+  line-height: 0;
+}
+
+.homeLink img {
+  width: 100%;
+  height: auto;
+}
+
+.desktopStage {
+  --card-half-height: 10.75vw;
+
+  position: fixed;
+  inset: 0;
+  display: grid;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  grid-template-columns: 25% 50% 25%;
+  overflow: hidden;
+  background: #000;
+}
+
+.desktopStage::before,
+.desktopStage::after {
+  position: absolute;
+  z-index: 5;
+  right: 0;
+  left: 0;
+  border-top: 1px dotted rgb(248 205 153 / 55%);
+  content: "";
+  pointer-events: none;
+}
+
+.desktopStage::before {
+  top: calc(50% - var(--card-half-height) - 15px);
+}
+
+.desktopStage::after {
+  top: calc(50% + var(--card-half-height) + 15px);
+}
+
+.leftPanel,
+.galleryPanel {
+  border-right: 1px dotted rgb(248 205 153 / 55%);
+}
+
+.leftPanel,
+.rightPanel {
+  position: relative;
+  min-width: 0;
+}
+
+.galleryPanel {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+
+.leftDetails,
+.rightDetails {
+  position: absolute;
+  top: calc(50% - var(--card-half-height) + 25px);
+  bottom: calc(50% - var(--card-half-height) + 15px);
+  display: flex;
+  flex-direction: column;
+  animation: details-in 420ms ease both;
+}
+
+.leftDetails {
+  right: clamp(1rem, 2vw, 2.5rem);
+  left: clamp(1.15rem, 2.2vw, 2.75rem);
+}
+
+.rightDetails {
+  right: clamp(1.15rem, 2.2vw, 2.75rem);
+  left: clamp(1rem, 2vw, 2.5rem);
+}
+
+.projectFile,
+.label,
+.projectName {
+  margin: 0;
+  font-size: clamp(0.75rem, 1.02vw, 1.05rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.projectFile,
+.label {
+  font-size: 18px;
+}
+
+.projectFile {
+  text-align: center;
+}
+
+.rollWindow,
+.sampleWindow {
+  display: inline-grid;
+  height: 1.15em;
+  grid-template-rows: 1.15em;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.rollOld,
+.rollNew,
+.sampleOld,
+.sampleNew {
+  grid-area: 1 / 1;
+  display: block;
+  white-space: nowrap;
+}
+
+.rollOld,
+.sampleOld {
+  transform: translateY(-100%);
+}
+
+.services .rollWindow {
+  height: 1.1em;
+  grid-template-rows: 1.1em;
+}
+
+.sampleWindow {
+  height: 1.2em;
+  grid-template-rows: 1.2em;
+}
+
+.visitLink {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  width: fit-content;
+  min-width: 10.5rem;
+  min-height: 5.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: auto;
+  padding: 1rem;
+  border: 1px solid rgb(248 205 153 / 72%);
+  border-radius: 50%;
+  color: inherit;
+  font-size: clamp(0.9rem, 1.15vw, 1.2rem);
+  text-decoration: none;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
+}
+
+.visitLink::before,
+.visitLink::after {
+  position: absolute;
+  z-index: 0;
+  border: 1px solid rgb(248 205 153 / 48%);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.visitLink::before {
+  inset: -0.55rem;
+}
+
+.visitLink::after {
+  inset: -1.1rem;
+}
+
+.visitLink:hover {
+  background: #f8cd99;
+  color: #000;
+}
+
+.visitLink > span:not(.visitDot) {
+  position: relative;
+  z-index: 1;
+  font-size: 1.3em;
+}
+
+.visitDot {
+  position: absolute;
+  z-index: 1;
+  top: 0.5rem;
+  left: 50%;
+  width: 0.3rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  transform: translateX(-50%);
+}
+
+.projectFooter {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.services {
+  margin: 0;
+  padding: 0;
+  color: #999;
+  font-size: clamp(0.75rem, 1vw, 1.05rem);
+  font-family: Arial, sans-serif;
+  line-height: 1.1;
+  list-style: none;
+}
+
+.projectName {
+  flex: none;
+  text-align: right;
+}
+
+.typeface {
+  margin-bottom: auto;
+}
+
+.typeSample {
+  margin: 0.3rem 0 0;
+  color: rgb(248 205 153 / 72%);
+  font-family: Arial, sans-serif;
+  font-size: clamp(0.7rem, 0.92vw, 0.95rem);
+  letter-spacing: 0.015em;
+}
+
+.brief {
+  position: absolute;
+  top: 135px;
+  right: 0;
+  left: 0;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.briefRoll {
+  display: grid;
+  overflow: hidden;
+}
+
+.brief > p:last-child,
+.briefText {
+  margin: 0.65rem 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.briefText {
+  grid-area: 1 / 1;
+}
+
+.colors {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.colorDots {
+  display: flex;
+  padding-left: 0.7rem;
+}
+
+.colorDots span {
+  width: clamp(1.6rem, 2.3vw, 2.4rem);
+  aspect-ratio: 1;
+  margin-left: -0.7rem;
+  border: 1px solid rgb(248 205 153 / 70%);
+  border-radius: 50%;
+}
+
+.arrowButton {
+  position: absolute;
+  z-index: 7;
+  display: grid;
+  width: 56px;
+  aspect-ratio: 1;
+  place-items: center;
+  padding: 0;
+  border: 1px dotted rgb(248 205 153 / 78%);
+  border-radius: 50%;
+  background: #000;
+  color: #f8cd99;
+  font: inherit;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.arrowButton:hover {
+  transform: scale(1.08);
+  background: #f8cd99;
+  color: #000;
+}
+
+.previousButton {
+  top: calc(
+    50% - var(--card-half-height) - 15px - 56px - 6px
+  );
+  right: 0.7rem;
+}
+
+.nextButton {
+  top: calc(50% + var(--card-half-height) + 15px + 6px);
+  left: 0.7rem;
+}
+
+.slides {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40vw;
+  aspect-ratio: 1.86;
+  transform: translate(-50%, -50%);
+}
+
+.imageFrame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border: 1px solid rgb(248 205 153 / 70%);
+  background: #111;
+}
+
+.projectImage {
+  object-fit: contain;
+  object-position: center top;
+}
+
+.desktopStage .projectImage {
+  opacity: 0.45;
+  filter: brightness(0.3);
+  transition:
+    opacity 400ms ease,
+    filter 400ms ease;
+}
+
+.desktopStage .activeSlide .projectImage {
+  opacity: 1;
+  filter: brightness(1);
+}
+
+.projectCardLink {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.projectCardLink:focus-visible,
+.visitLink:focus-visible,
+.arrowButton:focus-visible,
+.homeLink:focus-visible {
+  outline: 2px solid #f8cd99;
+  outline-offset: 4px;
+}
+
+.mobileProjects {
+  display: none;
+}
+
+@keyframes details-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leftDetails,
+  .rightDetails {
+    animation: none;
+  }
+
+  .arrowButton,
+  .visitLink {
+    transition-duration: 0ms;
+  }
+
+  .desktopStage .projectImage {
+    transition-duration: 0ms;
+  }
+}
+
+@media (max-width: 767px) {
+  .workPage {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding-bottom: 2rem;
+  }
+
+  .header {
+    position: relative;
+    right: 0;
+    left: 0;
+    height: 5rem;
+    padding: 0 1.25rem;
+    border-bottom: 1px dotted rgb(248 205 153 / 55%);
+  }
+
+  .homeLink {
+    width: 3.1rem;
+  }
+
+  .desktopStage {
+    display: none;
+  }
+
+  .mobileProjects {
+    display: block;
+    padding: 1.5rem 1.25rem 0;
+  }
+
+  .mobileProject {
+    padding: 0 0 2.25rem;
+  }
+
+  .mobileImage {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border: 1px solid rgb(248 205 153 / 70%);
+    background: #111;
+  }
+
+  .mobileDetails {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.25rem 1rem;
+    padding: 1rem 0 0.25rem;
+  }
+
+  .mobileDetails .projectFile,
+  .mobileDetails .visitLink,
+  .mobileDetails .projectFooter,
+  .mobileDetails .typeface,
+  .mobileDetails .brief,
+  .mobileDetails .colors {
+    margin: 0;
+  }
+
+  .mobileDetails .visitLink {
+    min-width: 0;
+    min-height: 3.5rem;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .mobileDetails .visitLink::before {
+    inset: -0.3rem;
+  }
+
+  .mobileDetails .visitLink::after {
+    inset: -0.6rem;
+  }
+
+  .mobileDetails .visitDot {
+    top: 0.3rem;
+  }
+
+  .mobileDetails .projectFooter {
+    grid-column: 1;
+    display: block;
+  }
+
+  .mobileDetails .projectName {
+    margin-top: 0.75rem;
+    text-align: left;
+  }
+
+  .mobileDetails .typeface,
+  .mobileDetails .brief,
+  .mobileDetails .colors {
+    grid-column: 2;
+  }
+
+  .mobileDetails .brief > p:last-child {
+    font-size: 15px;
+  }
+
+  .mobileDetails .colors {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}

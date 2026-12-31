@@ -7,7 +7,7 @@ import styles from "./home.module.css";
 // Add your booking URL here.
 const BOOKING_URL = "#";
 
-const LOGO_SIZE = "5.3vw";
+const LOGO_SIZE = "7vw";
 const FOOTER_STYLE = {
   "--wordmark-w": "clamp(7rem, 12.71vw, 15.25rem)",
 } as CSSProperties;
@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <section className={styles.hero}>
       <Image
-        src="/background-image/home.jpeg"
+        src="/background-image/homez.jpeg"
         alt=""
         fill
         priority
