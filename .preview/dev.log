@@ -1,0 +1,700 @@
+
+> my-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.16:3000
+✓ Ready in 6.3s
+✓ Running next.config.ts took 306ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+○ Compiling / ...
+ GET / 200 in 2.3s (next.js: 1377ms, application-code: 939ms)
+ GET / 200 in 1011ms (next.js: 8ms, application-code: 1003ms)
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\MUGI\AppData\Local\Temp\next-panic-a49e84cd048a961168e34a33935a2b2a.log.
+
+To help make Turbopack better, report this error by ]8;;https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29&body=Turbopack%20version%3A%20%60975316f4%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0A%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A%0ACaused%20by%3A%0A-%20reading%20file%20%22%5C%5C%5C%5C%3F%5C%5CD%3A%5C%5Cdev%20portfolio%5C%5Cmy-app%5C%5C.preview%5C%5Cchrome-n1920%5C%5CDefault%5C%5CNetwork%5C%5CCookies%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%0ADebug%20info%3A%0A-%20Execution%20of%20endpoint_client_changed_with_issues_operation%20failed%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AProject%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aclient_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppProject%3A%3Aapp_module_graphs%20failed%0A-%20Execution%20of%20%2A%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aadditional_entries%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs_inner%20failed%0A-%20Execution%20of%20SingleModuleGraph%3A%3Anew_with_entries_visited_intern%20failed%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20Execution%20of%20primary_chunkable_referenced_modules%20failed%0A-%20Execution%20of%20%3CCssModule%20as%20Module%3E%3A%3Areferences%20failed%0A-%20Execution%20of%20parse_css%20failed%0A-%20Execution%20of%20%3CPostCssTransformedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20PostCssTransformedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20%3CWebpackLoadersProcessedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20WebpackLoadersProcessedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20evaluate_webpack_loader%20failed%0A-%20Execution%20of%20track_glob%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20%3CDiskFileSystem%20as%20FileSystem%3E%3A%3Aread%20failed%0A-%20reading%20file%20%22%5C%5C%5C%5C%3F%5C%5CD%3A%5C%5Cdev%20portfolio%5C%5Cmy-app%5C%5C.preview%5C%5Cchrome-n1920%5C%5CDefault%5C%5CNetwork%5C%5CCookies%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace\clicking here.]8;;\
+-----
+
+✓ Compiled in 2.8s
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\MUGI\AppData\Local\Temp\next-panic-a49e84cd048a961168e34a33935a2b2a.log.
+
+To help make Turbopack better, report this error by ]8;;https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20Failed%20to%20write%20app%20endpoint%20%2Fpage&body=Turbopack%20version%3A%20%60975316f4%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0AFailed%20to%20write%20app%20endpoint%20%2Fpage%0A%0ACaused%20by%3A%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20reading%20file%20%22%5C%5C%5C%5C%3F%5C%5CD%3A%5C%5Cdev%20portfolio%5C%5Cmy-app%5C%5C.preview%5C%5Cchrome-n1920%5C%5CDefault%5C%5CNetwork%5C%5CCookies%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%0ADebug%20info%3A%0A-%20Execution%20of%20get_written_endpoint_with_issues_operation%20failed%0A-%20Execution%20of%20endpoint_write_to_disk_operation%20failed%0A-%20Execution%20of%20endpoint_write_to_disk_output%20failed%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aoutput%20failed%0A-%20Failed%20to%20write%20app%20endpoint%20%2Fpage%0A-%20Execution%20of%20%2Aall_asset_paths%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aoutput_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppProject%3A%3Aapp_module_graphs%20failed%0A-%20Execution%20of%20%2A%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aadditional_entries%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs_inner%20failed%0A-%20Execution%20of%20SingleModuleGraph%3A%3Anew_with_entries_visited_intern%20failed%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20Execution%20of%20primary_chunkable_referenced_modules%20failed%0A-%20Execution%20of%20%3CCssModule%20as%20Module%3E%3A%3Areferences%20failed%0A-%20Execution%20of%20parse_css%20failed%0A-%20Execution%20of%20%3CPostCssTransformedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20PostCssTransformedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20%3CWebpackLoadersProcessedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20WebpackLoadersProcessedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20evaluate_webpack_loader%20failed%0A-%20Execution%20of%20track_glob%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20%3CDiskFileSystem%20as%20FileSystem%3E%3A%3Aread%20failed%0A-%20reading%20file%20%22%5C%5C%5C%5C%3F%5C%5CD%3A%5C%5Cdev%20portfolio%5C%5Cmy-app%5C%5C.preview%5C%5Cchrome-n1920%5C%5CDefault%5C%5CNetwork%5C%5CCookies%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace\clicking here.]8;;\
+-----
+
+○ Compiling /_error ...
+ GET / 500 in 7.3s (next.js: 5.3s, application-code: 1974ms)
+ GET / 500 in 8.2s (next.js: 8.1s, application-code: 97ms)
+[browser] Uncaught Error: An unexpected Turbopack error occurred. Please see the output of `next dev` for more details.
+[browser] Uncaught Error: An unexpected Turbopack error occurred. Please see the output of `next dev` for more details.
+ GET / 200 in 639ms (next.js: 64ms, application-code: 575ms)
+ GET / 200 in 173ms (next.js: 7ms, application-code: 166ms)
+ GET / 200 in 502ms (next.js: 51ms, application-code: 451ms)
+✓ Compiled in 280ms
+ GET / 200 in 623ms (next.js: 74ms, application-code: 549ms)
+ GET / 200 in 473ms (next.js: 54ms, application-code: 419ms)
+ GET / 200 in 589ms (next.js: 30ms, application-code: 560ms)
+ GET / 200 in 822ms (next.js: 61ms, application-code: 761ms)
+ GET / 200 in 379ms (next.js: 42ms, application-code: 337ms)
+✓ Compiled in 124ms
+ GET / 200 in 477ms (next.js: 34ms, application-code: 444ms)
+ GET / 200 in 152ms (next.js: 11ms, application-code: 141ms)
+ GET / 200 in 756ms (next.js: 36ms, application-code: 720ms)
+ GET / 200 in 642ms (next.js: 47ms, application-code: 594ms)
+✓ Compiled in 134ms
+ GET / 200 in 234ms (next.js: 13ms, application-code: 222ms)
+✓ Compiled in 57ms
+ GET / 200 in 108ms (next.js: 9ms, application-code: 99ms)
+ GET / 200 in 202ms (next.js: 10ms, application-code: 192ms)
+ GET / 200 in 159ms (next.js: 10ms, application-code: 150ms)
+ GET / 200 in 1013ms (next.js: 65ms, application-code: 948ms)
+✓ Compiled in 122ms
+ GET / 200 in 529ms (next.js: 55ms, application-code: 474ms)
+ HEAD / 200 in 53ms (next.js: 3ms, application-code: 50ms)
+ GET / 200 in 235ms (next.js: 5ms, application-code: 229ms)
+ GET / 200 in 130ms (next.js: 5ms, application-code: 125ms)
+✓ Compiled in 35ms
+ GET / 200 in 168ms (next.js: 13ms, application-code: 155ms)
+✓ Compiled in 33ms
+ GET / 200 in 100ms (next.js: 17ms, application-code: 83ms)
+✓ Compiled in 283ms
+✓ Compiled in 48ms
+ GET / 200 in 65ms (next.js: 10ms, application-code: 55ms)
+ GET / 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ GET / 200 in 433ms (next.js: 4ms, application-code: 429ms)
+ GET / 200 in 422ms (next.js: 4ms, application-code: 418ms)
+✓ Compiled in 16ms
+ GET / 200 in 67ms (next.js: 6ms, application-code: 62ms)
+✓ Compiled in 16ms
+ GET / 200 in 104ms (next.js: 17ms, application-code: 87ms)
+ GET / 200 in 179ms (next.js: 5ms, application-code: 174ms)
+ GET / 200 in 76ms (next.js: 4ms, application-code: 71ms)
+⚠ Blocked cross-origin request to Next.js dev resource /_next/hmr from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 50ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 35ms (next.js: 5ms, application-code: 29ms)
+ GET / 200 in 179ms (next.js: 18ms, application-code: 161ms)
+ GET / 200 in 41ms (next.js: 1.9ms, application-code: 39ms)
+ GET / 200 in 58ms (next.js: 6ms, application-code: 52ms)
+ GET / 200 in 48ms (next.js: 2ms, application-code: 46ms)
+✓ Compiled in 477ms
+✓ Compiled in 99ms
+ GET / 200 in 77ms (next.js: 27ms, application-code: 50ms)
+ GET / 200 in 64ms (next.js: 2ms, application-code: 62ms)
+ GET / 200 in 32ms (next.js: 5ms, application-code: 27ms)
+ GET / 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET / 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET / 200 in 27ms (next.js: 6ms, application-code: 21ms)
+ GET / 200 in 74ms (next.js: 3ms, application-code: 71ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 44ms)
+ GET / 200 in 156ms (next.js: 7ms, application-code: 149ms)
+ GET / 200 in 50ms (next.js: 2.0ms, application-code: 48ms)
+✓ Compiled in 11ms
+ GET / 200 in 79ms (next.js: 5ms, application-code: 74ms)
+ GET / 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET / 200 in 154ms (next.js: 6ms, application-code: 148ms)
+ GET / 200 in 115ms (next.js: 11ms, application-code: 104ms)
+ GET / 200 in 51ms (next.js: 3ms, application-code: 48ms)
+✓ Compiled in 17ms
+ GET / 200 in 90ms (next.js: 9ms, application-code: 81ms)
+ GET / 200 in 136ms (next.js: 6ms, application-code: 129ms)
+ GET / 200 in 51ms (next.js: 4ms, application-code: 47ms)
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "*" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "[hidden]:where(:not([hidden="until-found"]))" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "a" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "abbr:where([title])" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "audio" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "b" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "button" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "canvas" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "code" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "embed" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h1" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h2" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h3" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h4" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h5" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "h6" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "hr" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "iframe" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "img" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "input" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "input:where([type="button"], [type="reset"], [type="submit"])" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "kbd" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "menu" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "object" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "ol" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "optgroup" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "pre" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "progress" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "samp" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "select" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "small" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "strong" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "sub" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "summary" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "sup" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "svg" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "table" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "textarea" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "ul" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+[browser] ./app/home.module.css
+Error: Transforming CSS failed
+Selector "video" is not pure. Pure selectors must contain at least one local class or id.
+
+Import trace:
+  Server Component:
+    ./app/home.module.css
+    ./app/page.tsx 
+✓ Compiled in 11ms
+ GET / 200 in 72ms (next.js: 8ms, application-code: 64ms)
+✓ Compiled in 136ms
+ GET / 200 in 54ms (next.js: 5ms, application-code: 49ms)
+✓ Compiled in 39ms
+ GET / 200 in 70ms (next.js: 11ms, application-code: 59ms)
+✓ Compiled in 15ms
+ GET / 200 in 76ms (next.js: 6ms, application-code: 70ms)
+✓ Compiled in 21ms
+ GET / 200 in 79ms (next.js: 8ms, application-code: 72ms)
+ GET / 200 in 58ms (next.js: 2ms, application-code: 56ms)
+ GET / 200 in 172ms (next.js: 5ms, application-code: 167ms)
+ GET / 200 in 161ms (next.js: 4ms, application-code: 156ms)
+ GET / 200 in 89ms (next.js: 5ms, application-code: 85ms)
+ GET / 200 in 64ms (next.js: 5ms, application-code: 59ms)
+ GET / 200 in 102ms (next.js: 4ms, application-code: 98ms)
+ GET / 200 in 105ms (next.js: 6ms, application-code: 98ms)
+ GET / 200 in 79ms (next.js: 5ms, application-code: 73ms)
+ GET / 200 in 82ms (next.js: 3ms, application-code: 79ms)
+✓ Compiled in 11ms
+✓ Compiled in 71ms
+ GET / 200 in 1148ms (next.js: 56ms, application-code: 1092ms)
+✓ Compiled in 148ms
+ GET / 200 in 63ms (next.js: 7ms, application-code: 56ms)
+ GET / 200 in 54ms (next.js: 3ms, application-code: 51ms)
+✓ Compiled in 19ms
+ GET / 200 in 74ms (next.js: 6ms, application-code: 68ms)
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  [90m2 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+  [90m3 |[0m [36mimport[0m [33mLiveTime[0m [36mfrom[0m [32m"./components/live-time"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mSiteMenu[0m [36mfrom[0m [32m"./components/site-menu"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m styles [36mfrom[0m [32m"./home.module.css"[0m;
+  [90m6 |[0m
+  [90m7 |[0m [90m// Add your booking URL here.[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+✓ Compiled in 204ms
+✓ Compiled in 76ms
+ GET / 200 in 53ms (next.js: 5ms, application-code: 48ms)
+✓ Compiled in 392ms
+✓ Compiled in 45ms
+✓ Compiled in 116ms
+✓ Compiled in 62ms
+✓ Compiled in 45ms
+[browser] ./app/page.tsx:4:1
+Error: Module not found: Can't resolve './components/site-menu'
+  2 | import Image from "next/image";
+  3 | import LiveTime from "./components/live-time";
+> 4 | import SiteMenu from "./components/site-menu";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import styles from "./home.module.css";
+  6 |
+  7 | // Add your booking URL here.
+
+https://nextjs.org/docs/messages/module-not-found 
+✓ Compiled in 22ms
+✓ Compiled in 16ms
+✓ Compiled in 16ms
+✓ Compiled in 11ms
+✓ Compiled in 9ms
+✓ Compiled in 9ms

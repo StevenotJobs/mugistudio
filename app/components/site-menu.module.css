@@ -1,0 +1,324 @@
+.trigger {
+  z-index: 60;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f8cd99;
+  cursor: pointer;
+  transition: opacity 200ms;
+}
+
+.trigger:hover {
+  opacity: 0.8;
+}
+
+.trigger:focus-visible,
+.panelMenuButton:focus-visible,
+.closeButton:focus-visible,
+.navigation a:focus-visible,
+.contact a:focus-visible {
+  outline: 2px solid #f8cd99;
+  outline-offset: 4px;
+}
+
+.triggerImage {
+  display: block;
+  width: auto;
+  height: clamp(2.1rem, 3.6vw, 3.4rem);
+}
+
+.panelMenuButton {
+  position: absolute;
+  top: 14.25%;
+  right: 3.36%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 3.1vw;
+  letter-spacing: 0.035em;
+  line-height: 1;
+  cursor: pointer;
+  transition: opacity 200ms;
+}
+
+.panelMenuButton:hover {
+  opacity: 0.8;
+}
+
+.panel {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 27.3vw;
+  overflow: hidden;
+  background: #000;
+  color: #f8cd99;
+  transform: translateY(-100%);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    transform 300ms ease,
+    visibility 0s linear 300ms;
+}
+
+.panelOpen {
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    transform 300ms ease,
+    visibility 0s;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.grid span {
+  position: absolute;
+  display: block;
+  background: #f8cd99;
+  opacity: 0.75;
+}
+
+.grid span:nth-child(-n + 5) {
+  top: 0;
+  height: 92%;
+  width: 1px;
+}
+
+.grid span:nth-child(1) {
+  left: 15.4%;
+}
+
+.grid span:nth-child(2) {
+  left: 31.2%;
+}
+
+.grid span:nth-child(3) {
+  left: 46.2%;
+}
+
+.grid span:nth-child(4) {
+  left: 61.5%;
+}
+
+.grid span:nth-child(5) {
+  left: 76.9%;
+}
+
+.grid span:nth-child(n + 6) {
+  left: 2%;
+  right: 2%;
+  height: 1px;
+}
+
+.grid span:nth-child(6) {
+  top: 43%;
+}
+
+.grid span:nth-child(7) {
+  top: 69%;
+}
+
+.smiley {
+  position: absolute;
+  top: -2.85%;
+  left: 2.12%;
+  width: 11.8vw;
+  height: auto;
+}
+
+.wordmark {
+  position: absolute;
+  top: 54.75%;
+  left: 0.83%;
+  width: 14.22vw;
+  height: auto;
+}
+
+.navigation {
+  position: absolute;
+  top: 43%;
+  left: 15.4%;
+  width: 61.5%;
+  height: 26%;
+  transform: translateY(2.25px);
+}
+
+.navigation ul {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation li:nth-child(1) {
+  transform: translateX(-0.42vw);
+}
+
+.navigation li:nth-child(2) {
+  transform: translateX(0.69vw);
+}
+
+.navigation li:nth-child(3) {
+  transform: translateX(0.35vw);
+}
+
+.navigation li:nth-child(4) {
+  transform: translateX(0.07vw);
+}
+
+.navigation a {
+  color: inherit;
+  font-size: 3.5vw;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: opacity 200ms;
+}
+
+.navigation a:hover,
+.contact a:hover {
+  opacity: 0.7;
+}
+
+.closeButton {
+  position: absolute;
+  top: 57%;
+  left: 85.9%;
+  display: flex;
+  width: 4.8vw;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition: opacity 200ms;
+}
+
+.closeButton:hover {
+  opacity: 0.78;
+}
+
+.closeIcon {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.contact {
+  position: absolute;
+  right: 0.2vw;
+  bottom: 4.75%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: inherit;
+  font-family: monospace;
+  font-size: 1.15vw;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+}
+
+.contact a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 200ms;
+}
+
+@media (max-width: 767px) {
+  .panelMenuButton {
+    top: 20px;
+    right: 20px;
+    font-size: 1rem;
+  }
+
+  .panel {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100svh;
+  }
+
+  .grid {
+    display: none;
+  }
+
+  .smiley {
+    top: 24px;
+    left: 20px;
+    width: 56px;
+  }
+
+  .wordmark {
+    top: auto;
+    bottom: 22%;
+    left: 20px;
+    width: min(48vw, 180px);
+  }
+
+  .navigation {
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: auto;
+    transform: translateY(-50%);
+  }
+
+  .navigation ul {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.25rem, 5vh, 2.5rem);
+  }
+
+  .navigation li {
+    transform: none;
+  }
+
+  .navigation a {
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+  }
+
+  .closeButton {
+    top: 76px;
+    right: 16px;
+    left: auto;
+    width: max(44px, 12vw);
+    transform: none;
+  }
+
+  .contact {
+    right: 20px;
+    bottom: 24px;
+    font-size: clamp(0.85rem, 3.6vw, 1rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .panelOpen {
+    transition-duration: 0.01ms;
+  }
+}
