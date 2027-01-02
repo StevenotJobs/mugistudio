@@ -1,5 +1,8 @@
 .trigger {
-  z-index: 60;
+  position: fixed;
+  top: clamp(1.25rem, 4.5vh, 4rem);
+  right: clamp(1.25rem, 2.2vw, 3rem);
+  z-index: 110;
   display: inline-flex;
   flex: none;
   align-items: center;
@@ -7,8 +10,9 @@
   padding: 0;
   border: 0;
   background: transparent;
-  color: #f8cd99;
+  color: var(--peach);
   cursor: pointer;
+  font-family: var(--font-handjet), "Trebuchet MS", sans-serif;
   transition: opacity 200ms;
 }
 
@@ -25,50 +29,98 @@
   text-underline-offset: 0.2em;
 }
 
-.navigation a:focus-visible,
-.contact a:focus-visible {
-  outline: 2px solid #f8cd99;
-  outline-offset: 4px;
+.headerSlot {
+  display: none;
 }
 
-.closeButton:focus-visible {
-  outline: 2px solid #f8cd99;
-  outline-offset: 4px;
+.navigation a:focus,
+.contact a:focus {
+  outline: none;
 }
 
 .triggerLabel {
+  position: relative;
+  display: inline-flex;
+  height: 1em;
+  overflow: visible;
   font-size: clamp(1.5rem, 2.6vw, 2.5rem);
   font-weight: 600;
   line-height: 1;
 }
 
-.panel {
-  position: fixed;
-  inset: 0 0 auto 0;
-  z-index: 100;
-  height: 25vw;
-  display: grid;
-  grid-template-columns: 15.4% 15.8% 15% 15.3% 15.4% 23.1%;
-  grid-template-rows: 45% 25% 30%;
-  overflow: hidden;
-  outline: none;
-  background: #000;
-  color: #f8cd99;
-  transform: translateY(-100%);
-  visibility: hidden;
+.triggerLabelLayer {
+  display: inline-flex;
+  height: 100%;
   pointer-events: none;
-  transition:
-    transform 300ms ease,
-    visibility 0s linear 300ms;
 }
 
-.panelOpen {
-  transform: translateY(0);
-  visibility: visible;
-  pointer-events: auto;
-  transition:
-    transform 300ms ease,
-    visibility 0s;
+.triggerLabelPeach {
+  position: relative;
+  color: var(--peach);
+}
+
+.triggerLabelDark {
+  position: absolute;
+  inset: 0;
+  color: #14120D;
+  pointer-events: none;
+  clip-path: inset(0 0 100% 0);
+}
+
+.triggerLabel[data-menu-open="true"] .triggerLabelDark {
+  clip-path: inset(0 0 100% 0) !important;
+}
+
+.triggerLetterBox {
+  display: block;
+  flex: none;
+  height: 1em;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.triggerLetterStack {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.triggerLetter {
+  display: block;
+  height: 100%;
+  flex: none;
+  line-height: 1;
+  white-space: pre;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: color-mix(in srgb, var(--bg) 40%, transparent);
+  backdrop-filter: blur(0);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  height: 65vh;
+  min-height: 420px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: 39% 22% 39%;
+  overflow: hidden;
+  outline: none;
+  background: var(--bg);
+  color: var(--paper);
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .grid {
@@ -80,55 +132,54 @@
 .grid span {
   position: absolute;
   display: block;
-  background: #f8cd99;
-  opacity: 0.75;
+  background: none;
+  border: 0;
 }
 
-.grid span:nth-child(-n + 5) {
+.grid span:nth-child(-n + 4) {
   top: 0;
-  height: 92%;
-  width: 1px;
+  bottom: 0;
+  width: 0;
+  border-left: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
 }
 
 .grid span:nth-child(1) {
-  left: 15.4%;
+  left: 20%;
 }
 
 .grid span:nth-child(2) {
-  left: 31.2%;
+  left: 40%;
 }
 
 .grid span:nth-child(3) {
-  left: 46.2%;
+  left: 60%;
 }
 
 .grid span:nth-child(4) {
-  left: 61.5%;
+  left: 80%;
+}
+
+.grid span:nth-child(n + 5) {
+  left: 16px;
+  right: 16px;
+  height: 0;
+  border-top: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
 }
 
 .grid span:nth-child(5) {
-  left: 76.9%;
-}
-
-.grid span:nth-child(n + 6) {
-  left: 2%;
-  right: 2%;
-  height: 1px;
+  top: 39%;
 }
 
 .grid span:nth-child(6) {
-  top: 43%;
-}
-
-.grid span:nth-child(7) {
-  top: 69%;
+  top: 61%;
 }
 
 .smiley {
   grid-column: 1;
   grid-row: 1;
-  justify-self: center;
-  align-self: center;
+  justify-self: start;
+  align-self: start;
+  margin: 30px 0 0 16px;
   width: 10vw;
   height: auto;
 }
@@ -136,11 +187,11 @@
 .wordmark {
   grid-column: 1;
   grid-row: 3;
-  justify-self: center;
-  align-self: center;
+  justify-self: start;
+  align-self: end;
+  margin: 0 0 16px 16px;
   width: 15vw;
   height: auto;
-  transform: translateY(-2.1vw);
 }
 
 .navigation {
@@ -157,8 +208,14 @@
 .navigation li {
   display: flex;
   grid-row: 2;
+  min-height: 0;
   align-items: center;
   justify-content: center;
+}
+
+.navigationColumn {
+  position: relative;
+  display: inline-block;
 }
 
 .navigation li:nth-child(1) {
@@ -173,12 +230,11 @@
   grid-column: 4;
 }
 
-.navigation li:nth-child(4) {
-  grid-column: 5;
-}
-
 .navigation a {
-  color: inherit;
+  display: block;
+  overflow: hidden;
+  outline: none;
+  color: var(--peach);
   font-size: 3.1vw;
   font-weight: 600;
   letter-spacing: 0.045em;
@@ -188,84 +244,111 @@
   transition: opacity 200ms;
 }
 
+.navigationLabel {
+  display: block;
+}
+
 .navigation a:hover,
 .contact a:hover {
   opacity: 0.7;
+  color: var(--accent);
 }
 
-.closeButton {
-  grid-column: 6;
-  grid-row: 1;
-  justify-self: center;
-  align-self: center;
-  display: flex;
-  width: 4.8vw;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  transition: opacity 200ms;
+.navigation a:focus-visible,
+.contact a:focus-visible {
+  color: var(--accent);
 }
 
-.closeButton:hover {
-  opacity: 0.78;
+.brackets {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
 }
 
-.closeIcon {
-  display: block;
-  width: 100%;
-  height: auto;
+.bracketLeft,
+.bracketRight {
+  position: absolute;
+  top: 50%;
+  font-size: 3.1vw;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.bracketLeft {
+  left: -0.48em;
+}
+
+.bracketRight {
+  right: -0.48em;
+}
+
+.description {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 3;
+  width: max-content;
+  margin: 0;
+  margin-top: 20px;
+  color: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.35;
+  pointer-events: none;
+  text-align: center;
 }
 
 .contact {
-  grid-column: 6;
+  grid-column: 5;
   grid-row: 3;
   justify-self: end;
   align-self: end;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  margin: 0 1vw 1vw 0;
+  margin: 0 16px 16px 0;
   color: inherit;
-  font-family: monospace;
-  font-size: 1.15vw;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .contact a {
+  outline: none;
   color: inherit;
   text-decoration: none;
   transition: opacity 200ms;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 699px) {
   .panel {
     display: block;
-    height: 100vh;
     height: 100dvh;
-    min-height: 100svh;
+    min-height: 100dvh;
   }
 
   .grid {
-    display: none;
+    display: block;
   }
 
   .smiley {
     position: absolute;
-    top: 24px;
-    left: 20px;
+    top: 30px;
+    left: 16px;
+    margin: 0;
     width: clamp(5.5rem, 22vw, 7rem);
   }
 
   .wordmark {
     position: absolute;
     top: auto;
-    bottom: 22%;
-    left: 20px;
+    bottom: 16px;
+    left: 16px;
+    margin: 0;
     width: min(48vw, 180px);
     transform: none;
   }
@@ -294,25 +377,28 @@
     font-size: clamp(2.25rem, 10vw, 3.5rem);
   }
 
-  .closeButton {
-    position: absolute;
-    top: 24px;
-    right: 24px;
-    left: auto;
-    width: max(44px, 12vw);
+  .bracketLeft,
+  .bracketRight {
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+  }
+
+  .description {
+    font-size: 15px;
   }
 
   .contact {
     position: absolute;
-    right: 20px;
-    bottom: 24px;
-    font-size: clamp(0.85rem, 3.6vw, 1rem);
+    right: 16px;
+    bottom: 16px;
+    margin: 0;
+    font-size: 14px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .panel,
-  .panelOpen {
+  .trigger,
+  .navigation a,
+  .contact a {
     transition-duration: 0.01ms;
   }
 }

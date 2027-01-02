@@ -1,0 +1,48 @@
+.signature {
+  --signature-width: clamp(7rem, 12.71vw, 15.25rem);
+
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(0.5rem, 0.75vw, 0.9rem);
+  color: var(--peach);
+}
+
+.ink {
+  color: #14120d;
+}
+
+.copyright {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(0.15rem, 0.35vw, 0.3rem);
+}
+
+.copyrightMark {
+  display: block;
+  width: calc(var(--signature-width) * 0.123);
+  flex: none;
+  aspect-ratio: 1;
+  margin-bottom: calc(var(--signature-width) * -0.0103);
+  background: currentColor;
+  mask: url("/copyright-2027/copyright.svg") center / contain no-repeat;
+  -webkit-mask: url("/copyright-2027/copyright.svg") center / contain no-repeat;
+}
+
+.year {
+  margin-bottom: calc(var(--signature-width) * -0.026);
+  font-size: calc(var(--signature-width) * 0.145);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.wordmark {
+  width: var(--signature-width);
+  flex: none;
+  aspect-ratio: 226 / 145;
+  margin-bottom: calc(var(--signature-width) * -0.0966);
+  margin-left: calc(var(--signature-width) * -0.0498);
+  background: currentColor;
+  mask: url("/my-brandname/my-brand-name.svg") center / contain no-repeat;
+  -webkit-mask: url("/my-brandname/my-brand-name.svg") center / contain
+    no-repeat;
+}

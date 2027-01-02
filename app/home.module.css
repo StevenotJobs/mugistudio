@@ -5,14 +5,82 @@
   height: 100vh;
   min-height: 100svh;
   flex-direction: column;
+  background: #14120d;
+  color: var(--peach);
+}
+
+.heroInner {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: 1;
+  height: 100%;
+  min-height: 100svh;
+  flex-direction: column;
   overflow: hidden;
   background: #17110b;
-  color: #f8cd99;
 }
 
 .backgroundImage {
   object-fit: cover;
   object-position: center 60%;
+}
+
+.smoothWrapper {
+  position: relative;
+}
+
+.fixedChrome {
+  position: fixed;
+  z-index: 90;
+  inset: 0;
+  pointer-events: none;
+}
+
+.fixedLogo {
+  position: fixed;
+  top: clamp(1.25rem, 4.5vh, 4rem);
+  left: calc(clamp(1.25rem, 2.2vw, 3rem) - 1.771vw);
+  width: 7vw;
+  pointer-events: none;
+}
+
+.logoSlot {
+  flex: none;
+  aspect-ratio: 1;
+}
+
+.hero header > p:last-of-type {
+  color: var(--paper);
+}
+
+.smiley {
+  flex: none;
+  aspect-ratio: 1;
+  user-select: none;
+}
+
+.logoLayer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  mask: url("/my-logo/my-ever-first-brand-logo-1.svg") center / contain no-repeat;
+  -webkit-mask: url("/my-logo/my-ever-first-brand-logo-1.svg") center / contain
+    no-repeat;
+}
+
+.logoPeach {
+  background-color: var(--peach);
+}
+
+.logoDark {
+  background-color: #14120d;
+  clip-path: inset(0 0 100% 0);
+}
+
+.fixedLogo[data-menu-open="true"] .logoDark {
+  clip-path: inset(0 0 100% 0) !important;
 }
 
 .introCopy {
@@ -29,11 +97,12 @@
 }
 
 .introCopy p:first-child {
-  color: #fff;
+  color: var(--paper);
 }
 
 .introCopy p + p {
   margin-top: 0.3em;
+  color: var(--peach);
 }
 
 .headlineGroup {
@@ -46,6 +115,7 @@
   bottom: 4vw;
   left: 42.4%;
   margin: 0;
+  color: var(--peach);
   font-size: 5.1vw;
   font-weight: 600;
   line-height: 1;
@@ -66,40 +136,127 @@
 
 .bookingButton {
   position: absolute;
-  left: 100%;
-  bottom: 0;
+  z-index: 10;
+  top: auto;
+  left: clamp(1.25rem, 2.2vw, 3rem);
+  bottom: clamp(1.25rem, 4.5vh, 4rem);
   display: inline-block;
   width: 14vw;
   height: 3.5vw;
   box-sizing: border-box;
-  margin-left: 0.35vw;
-  top: auto;
-  right: auto;
   overflow: hidden;
-  border: 1px solid #f8cd99;
-  background: transparent;
-  color: #f8cd99;
+  border: 0;
   font-family: inherit;
   font-size: 1.8vw;
   font-weight: 600;
   line-height: calc(3.5vw - 2px);
   letter-spacing: 0.05em;
-  text-transform: uppercase;
+  text-transform: none;
   text-align: center;
   text-decoration: none;
   white-space: nowrap;
-  transition:
-    color 200ms,
-    background-color 200ms;
+  background: #14120d;
+  color: var(--peach);
 }
 
-.bookingButton:hover {
-  background: #f8cd99;
-  color: #17110b;
+.bookingFill {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
 }
 
-.bookingButton:focus-visible {
-  box-shadow: inset 0 0 0 2px #f8cd99;
+.bookingFillStrip {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: calc(20% + 1px);
+  background: var(--peach);
+  clip-path: inset(0 0% 0 0);
+}
+
+.bookingFillStrip:nth-child(1) {
+  top: -0.5px;
+}
+
+.bookingFillStrip:nth-child(2) {
+  top: calc(20% - 0.5px);
+}
+
+.bookingFillStrip:nth-child(3) {
+  top: calc(40% - 0.5px);
+}
+
+.bookingFillStrip:nth-child(4) {
+  top: calc(60% - 0.5px);
+}
+
+.bookingFillStrip:nth-child(5) {
+  top: calc(80% - 0.5px);
+}
+
+.bookingFace {
+  position: absolute;
+  inset: 0;
+}
+
+.bookingFace,
+.bookingStripFace {
+  display: flex;
+  gap: 0.4em;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.bookingFace {
+  z-index: 1;
+  color: var(--peach);
+}
+
+.bookingStripFace {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 500%;
+  color: #14120d;
+}
+
+.bookingFillStrip:nth-child(2) .bookingStripFace {
+  transform: translateY(-20%);
+}
+
+.bookingFillStrip:nth-child(3) .bookingStripFace {
+  transform: translateY(-40%);
+}
+
+.bookingFillStrip:nth-child(4) .bookingStripFace {
+  transform: translateY(-60%);
+}
+
+.bookingFillStrip:nth-child(5) .bookingStripFace {
+  transform: translateY(-80%);
+}
+
+.bookingArrow {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  overflow: visible;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bookingWipeBorder {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  border: 1.5px dotted var(--peach);
+  opacity: 1;
+  pointer-events: none;
 }
 
 @media (max-width: 47.999rem) {
@@ -133,9 +290,39 @@
   }
 
   .bookingButton {
+    position: relative;
+    bottom: auto;
+    left: auto;
     width: 11rem;
-    height: 2.75rem;
+    height: 3rem;
     font-size: 1.125rem;
     line-height: 1;
+  }
+}
+
+@media (hover: none) {
+  .bookingButton {
+    min-height: 48px;
+    background: var(--peach);
+    color: #14120d;
+  }
+
+  .bookingButton:active {
+    transform: scale(0.97);
+  }
+
+  .bookingFace {
+    color: #14120d;
+  }
+
+  .bookingFill,
+  .bookingWipeBorder {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bookingButton {
+    transition: none;
   }
 }

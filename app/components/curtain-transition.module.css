@@ -1,0 +1,21 @@
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.locked {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.column {
+  flex: 1 1 20%;
+  height: 100%;
+  background: var(--bg);
+  transform: scaleY(0);
+  transform-origin: top;
+}

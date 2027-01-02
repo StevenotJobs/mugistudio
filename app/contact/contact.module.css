@@ -1,0 +1,102 @@
+.page {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--paper);
+  font-family: var(--font-inter-tight), Arial, sans-serif;
+}
+
+.header {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  right: clamp(1.25rem, 2.2vw, 3rem);
+  left: clamp(1.25rem, 2.2vw, 3rem);
+  display: flex;
+  height: clamp(4.75rem, 9vh, 6.5rem);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.homeLink {
+  display: block;
+  width: clamp(2.75rem, 5vw, 5rem);
+  line-height: 0;
+}
+
+.homeLink img {
+  width: 100%;
+  height: auto;
+}
+
+.homeLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 0;
+  flex: 1 0 auto;
+  box-sizing: border-box;
+  place-items: center;
+  padding: clamp(6rem, 10vh, 7rem) clamp(1.25rem, 2.2vw, 3rem) 2rem;
+}
+
+.signatureFooter {
+  display: flex;
+  flex: none;
+  padding: 0 clamp(1.25rem, 2.2vw, 3rem) clamp(1.25rem, 2.2vw, 3rem);
+}
+
+.grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.grid span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
+}
+
+.grid span:first-child {
+  left: 25%;
+}
+
+.grid span:last-child {
+  left: 75%;
+}
+
+@media (max-width: 700px) {
+  .header {
+    position: relative;
+    right: 0;
+    left: 0;
+    height: 5rem;
+    padding: 0 1.25rem;
+    border-bottom: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
+  }
+
+  .homeLink {
+    width: 3.1rem;
+  }
+
+  .stage {
+    min-height: 0;
+    padding: 1.5rem 1.25rem 2rem;
+  }
+
+  .grid {
+    display: none;
+  }
+}

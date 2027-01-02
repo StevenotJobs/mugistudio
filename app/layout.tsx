@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Handjet } from "next/font/google";
+import CurtainTransition from "./components/curtain-transition";
 import "./globals.css";
 
 const handjet = Handjet({
@@ -18,7 +19,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${handjet.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <CurtainTransition>{children}</CurtainTransition>
+      </body>
     </html>
   );
 }

@@ -1,8 +1,8 @@
 .workPage {
   min-height: 100vh;
   min-height: 100svh;
-  background: #000;
-  color: #f8cd99;
+  background: var(--bg);
+  color: var(--paper);
 }
 
 .header {
@@ -39,7 +39,7 @@
   height: 100dvh;
   grid-template-columns: 25% 50% 25%;
   overflow: hidden;
-  background: #000;
+  background: var(--bg);
 }
 
 .desktopStage::before,
@@ -48,7 +48,7 @@
   z-index: 5;
   right: 0;
   left: 0;
-  border-top: 1px dotted rgb(248 205 153 / 55%);
+  border-top: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
   content: "";
   pointer-events: none;
 }
@@ -63,7 +63,7 @@
 
 .leftPanel,
 .galleryPanel {
-  border-right: 1px dotted rgb(248 205 153 / 55%);
+  border-right: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
 }
 
 .leftPanel,
@@ -104,6 +104,7 @@
 .label,
 .projectName {
   margin: 0;
+  color: var(--peach);
   font-size: clamp(0.75rem, 1.02vw, 1.05rem);
   font-weight: 600;
   line-height: 1.15;
@@ -163,7 +164,7 @@
   gap: 0.55rem;
   margin: auto;
   padding: 1rem;
-  border: 1px solid rgb(248 205 153 / 72%);
+  border: 1px solid color-mix(in srgb, var(--peach) 72%, transparent);
   border-radius: 50%;
   color: inherit;
   font-size: clamp(0.9rem, 1.15vw, 1.2rem);
@@ -177,7 +178,7 @@
 .visitLink::after {
   position: absolute;
   z-index: 0;
-  border: 1px solid rgb(248 205 153 / 48%);
+  border: 1px solid color-mix(in srgb, var(--peach) 48%, transparent);
   border-radius: 50%;
   content: "";
   pointer-events: none;
@@ -192,8 +193,8 @@
 }
 
 .visitLink:hover {
-  background: #f8cd99;
-  color: #000;
+  background: var(--accent);
+  color: var(--bg);
 }
 
 .visitLink > span:not(.visitDot) {
@@ -224,7 +225,7 @@
 .services {
   margin: 0;
   padding: 0;
-  color: #999;
+  color: var(--paper);
   font-size: clamp(0.75rem, 1vw, 1.05rem);
   font-family: Arial, sans-serif;
   line-height: 1.1;
@@ -242,7 +243,7 @@
 
 .typeSample {
   margin: 0.3rem 0 0;
-  color: rgb(248 205 153 / 72%);
+  color: var(--paper);
   font-family: Arial, sans-serif;
   font-size: clamp(0.7rem, 0.92vw, 0.95rem);
   letter-spacing: 0.015em;
@@ -302,10 +303,10 @@
   aspect-ratio: 1;
   place-items: center;
   padding: 0;
-  border: 1px dotted rgb(248 205 153 / 78%);
+  border: 1px dotted color-mix(in srgb, var(--peach) 78%, transparent);
   border-radius: 50%;
-  background: #000;
-  color: #f8cd99;
+  background: var(--bg);
+  color: var(--peach);
   font: inherit;
   font-size: clamp(1.4rem, 2vw, 2rem);
   line-height: 1;
@@ -318,8 +319,8 @@
 
 .arrowButton:hover {
   transform: scale(1.08);
-  background: #f8cd99;
-  color: #000;
+  background: var(--accent);
+  color: var(--bg);
 }
 
 .previousButton {
@@ -352,8 +353,8 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  border: 1px solid rgb(248 205 153 / 70%);
-  background: #111;
+  border: 1px solid color-mix(in srgb, var(--peach) 70%, transparent);
+  background: var(--bg);
 }
 
 .projectImage {
@@ -385,7 +386,7 @@
 .visitLink:focus-visible,
 .arrowButton:focus-visible,
 .homeLink:focus-visible {
-  outline: 2px solid #f8cd99;
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
 
@@ -434,7 +435,7 @@
     left: 0;
     height: 5rem;
     padding: 0 1.25rem;
-    border-bottom: 1px dotted rgb(248 205 153 / 55%);
+    border-bottom: 1px dotted color-mix(in srgb, var(--peach) 55%, transparent);
   }
 
   .homeLink {
@@ -460,8 +461,8 @@
     width: 100%;
     aspect-ratio: 16 / 10;
     overflow: hidden;
-    border: 1px solid rgb(248 205 153 / 70%);
-    background: #111;
+    border: 1px solid color-mix(in srgb, var(--peach) 70%, transparent);
+    background: var(--bg);
   }
 
   .mobileDetails {

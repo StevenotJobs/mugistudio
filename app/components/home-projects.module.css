@@ -1,0 +1,261 @@
+.section {
+  --projects-cream: #f8f2e8;
+
+  overflow: hidden;
+  background: #14120d;
+  color: var(--projects-cream);
+  padding: 3rem clamp(1.25rem, 2.5vw, 2.5rem) 2rem;
+}
+
+.heading {
+  margin: 0 auto clamp(4rem, 9vw, 8rem);
+  font-size: clamp(3rem, 8.5vw, 9rem);
+  font-weight: 700;
+  line-height: 0.88;
+  text-align: center;
+}
+
+.heading span,
+.closingLine {
+  display: block;
+}
+
+.projects {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.projectRow {
+  display: grid;
+  min-height: min(45vw, 38rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 45vw) minmax(0, 1fr);
+  border: 1px solid color-mix(in srgb, var(--projects-cream) 45%, transparent);
+  border-bottom: 0;
+}
+
+.projectRow:last-child {
+  border-bottom: 1px solid color-mix(in srgb, var(--projects-cream) 45%, transparent);
+}
+
+.briefPanel,
+.imageFrame,
+.visitLink {
+  min-width: 0;
+  border-right: 1px solid color-mix(in srgb, var(--projects-cream) 45%, transparent);
+}
+
+.briefPanel {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 2rem);
+  padding: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+.briefLabel {
+  flex: none;
+  font-size: clamp(0.85rem, 1.4vw, 1.3rem);
+  letter-spacing: 0.08em;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.briefCopy p {
+  margin: 0;
+  font-size: clamp(1rem, 1.55vw, 1.6rem);
+  line-height: 1.4;
+}
+
+.briefCopy h3 {
+  margin: 1.25em 0 0;
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.imageFrame {
+  position: relative;
+  align-self: center;
+  width: 100%;
+  aspect-ratio: 1.86;
+  overflow: hidden;
+  background: #14120d;
+}
+
+.screenshot {
+  object-fit: contain;
+}
+
+.tag {
+  position: absolute;
+  z-index: 1;
+  max-width: 44%;
+  padding: 0.25rem 0.4rem;
+  background: #14120d;
+  color: var(--projects-cream);
+  font-family: var(--font-handjet), "Trebuchet MS", sans-serif;
+  font-size: clamp(0.75rem, 1.2vw, 1.1rem);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.tagTopLeft {
+  top: 0.5rem;
+  left: 0.5rem;
+}
+
+.tagTopRight {
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+.tagBottomLeft {
+  bottom: 0.5rem;
+  left: 0.5rem;
+}
+
+.tagBottomRight {
+  right: 0.5rem;
+  bottom: 0.5rem;
+}
+
+.visitLink {
+  display: flex;
+  min-height: 12rem;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  align-self: center;
+  width: clamp(3.5rem, 5vw, 5rem);
+  border: 1px solid var(--projects-cream);
+  color: inherit;
+  font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+  writing-mode: vertical-rl;
+}
+
+.visitLink:hover,
+.visitLink:focus-visible {
+  background: var(--projects-cream);
+  color: #14120d;
+}
+
+.visitLink:focus-visible,
+.closingLink:focus-visible {
+  outline: 2px solid var(--projects-cream);
+  outline-offset: 5px;
+}
+
+.briefRight .briefPanel {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.briefRight .imageFrame {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.briefRight .visitLink {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.closingLink {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: clamp(6rem, 15vw, 14rem) auto clamp(4rem, 10vw, 9rem);
+  color: inherit;
+  font-size: clamp(4rem, 13vw, 13rem);
+  font-weight: 700;
+  line-height: 0.82;
+  text-align: center;
+  text-decoration: none;
+}
+
+.closingLine {
+  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: 4.5rem 1.25rem 1rem;
+  }
+
+  .heading {
+    margin-bottom: 3rem;
+    font-size: clamp(3rem, 13vw, 5rem);
+  }
+
+  .projectRow {
+    display: flex;
+    min-height: 0;
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .briefPanel,
+  .imageFrame,
+  .visitLink {
+    border-right: 0;
+  }
+
+  .imageFrame {
+    order: 0;
+  }
+
+  .briefPanel {
+    order: 1;
+    align-items: flex-start;
+    padding: 1.25rem 0;
+  }
+
+  .briefLabel {
+    font-size: 0.85rem;
+  }
+
+  .briefCopy p {
+    font-size: 1.05rem;
+  }
+
+  .briefCopy h3 {
+    margin-top: 0.8em;
+    font-size: 1.35rem;
+  }
+
+  .visitLink {
+    order: 2;
+    justify-self: auto;
+    align-self: flex-start;
+    width: auto;
+    min-height: 0;
+    padding: 0.8rem 1.1rem;
+    font-size: 1rem;
+    writing-mode: horizontal-tb;
+  }
+
+  .briefRight .briefPanel,
+  .briefRight .imageFrame,
+  .briefRight .visitLink {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .tag {
+    font-size: clamp(0.65rem, 2.7vw, 0.85rem);
+  }
+
+  .closingLink {
+    margin: 6rem auto 4rem;
+    font-size: clamp(3.5rem, 16vw, 6rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .visitLink {
+    transition: none;
+  }
+}
